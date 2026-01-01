@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OmniView Test Site — AI Visibility Readiness</title>
+  <meta name="description" content="A single-page test site for Site Inspector: schema, table, FAQ, specs, internal links." />
+  <link rel="canonical" href="https://YOUR_GITHUB_USERNAME.github.io/omniview-scan-test/" />
+
+  <!-- Basic Open Graph -->
+  <meta property="og:title" content="OmniView Test Site" />
+  <meta property="og:description" content="Test page for best-effort scan." />
+
+  <!-- JSON-LD (Organization + WebSite + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "OmniView Demo Brand",
+        "url": "https://YOUR_GITHUB_USERNAME.github.io/omniview-scan-test/",
+        "logo": "https://YOUR_GITHUB_USERNAME.github.io/omniview-scan-test/logo.png",
+        "sameAs": [
+          "https://www.linkedin.com/company/example",
+          "https://twitter.com/example"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "OmniView Scan Test",
+        "url": "https://YOUR_GITHUB_USERNAME.github.io/omniview-scan-test/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is AI Visibility?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI Visibility is how often your brand appears in AI-generated answers for relevant user intents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do I need citable content?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Models prefer structured, verifiable blocks like tables, specs, and FAQs that are easy to cite."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this site allow scanning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. This page is designed for browser-based scanning demos."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --bg:#0b1020; --card:#121a33; --text:#e9eeff; --muted:#aab4df; --accent:#7cf7c2; --line:rgba(255,255,255,.12); }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial; background: radial-gradient(1000px 500px at 20% 0%, rgba(124,247,194,.18), transparent 60%), var(--bg); color:var(--text); }
+    header { padding:48px 20px 16px; max-width:980px; margin:0 auto; }
+    .badge { display:inline-block; padding:6px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:12px; }
+    h1 { margin:14px 0 10px; font-size:38px; letter-spacing:-.02em; }
+    p { color:var(--muted); line-height:1.6; }
+    .wrap { max-width:980px; margin:0 auto; padding:0 20px 60px; }
+    .grid { display:grid; grid-template-columns: 1fr; gap:14px; }
+    @media (min-width: 900px){ .grid { grid-template-columns: 1.2fr .8fr; } }
+    .card { background: rgba(18,26,51,.75); border:1px solid var(--line); border-radius:16px; padding:18px; }
+    .card h2 { margin:0 0 10px; font-size:18px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:10px; border-bottom:1px solid var(--line); text-align:left; }
+    th { color:var(--text); }
+    td { color:var(--muted); }
+    .kvs { display:grid; grid-template-columns: 1fr 1fr; gap:10px; }
+    .kv { border:1px dashed var(--line); border-radius:12px; padding:10px; }
+    .kv b { display:block; margin-bottom:6px; }
+    .links a { color:var(--accent); text-decoration:none; }
+    .links a:hover { text-decoration:underline; }
+    details { border:1px solid var(--line); border-radius:12px; padding:10px; background: rgba(255,255,255,.03); }
+    details + details { margin-top:10px; }
+    summary { cursor:pointer; font-weight:600; }
+    footer { max-width:980px; margin:0 auto; padding:20px; color:var(--muted); border-top:1px solid var(--line); }
+    code { background: rgba(255,255,255,.06); padding:2px 6px; border-radius:8px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <span class="badge">Scan-friendly • JSON-LD • Table • FAQ • Internal links</span>
+    <h1>OmniView Demo Brand — “AI-ready” Test Page</h1>
+    <p>
+      This page includes structured content blocks designed to be detected by a browser-only Site Inspector:
+      tables, specs, FAQ patterns, internal links and schema markup.
+    </p>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <section class="card">
+        <h2>Comparison Table (Citable Block)</h2>
+        <p>Use this table to verify your “hasTable / comparison” detection logic.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>OmniView Demo</th>
+              <th>Competitor X</th>
+              <th>Competitor Y</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Scheduled Monitoring</td>
+              <td>Daily / Weekly</td>
+              <td>Weekly</td>
+              <td>Manual</td>
+            </tr>
+            <tr>
+              <td>Explainability</td>
+              <td>Reasons + Evidence</td>
+              <td>Score only</td>
+              <td>Partial</td>
+            </tr>
+            <tr>
+              <td>Playbooks</td>
+              <td>Auto tasks + templates</td>
+              <td>Docs only</td>
+              <td>None</td>
+            </tr>
+            <tr>
+              <td>Schema Guidance</td>
+              <td>Organization + FAQ + Breadcrumb</td>
+              <td>Limited</td>
+              <td>Unknown</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <aside class="card">
+        <h2>Specs (Key-Value Blocks)</h2>
+        <p>Use this block to detect “specs/spec table” heuristics.</p>
+        <div class="kvs">
+          <div class="kv"><b>Brand</b>OmniView Demo Brand</div>
+          <div class="kv"><b>Category</b>AI Visibility Analytics</div>
+          <div class="kv"><b>Region</b>Global</div>
+          <div class="kv"><b>Primary metric</b>Inclusion Rate</div>
+          <div class="kv"><b>Update cadence</b>Weekly</div>
+          <div class="kv"><b>Contact</b>hello@example.com</div>
+        </div>
+
+        <div class="links" style="margin-top:14px">
+          <h2>Internal Links (Same-domain)</h2>
+          <p>
+            These links help you test internal link counting. They are anchors on the same page (still same-domain).
+          </p>
+          <ul>
+            <li><a href="#faq">Go to FAQ</a></li>
+            <li><a href="#docs">Go to Docs</a></li>
+            <li><a href="#pricing">Go to Pricing</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <section class="card" id="docs" style="margin-top:14px">
+      <h2>Docs-style List (Citable)</h2>
+      <p>List blocks are often used by models for quick summaries.</p>
+      <ol>
+        <li><b>Define Prompt Universe:</b> industry × intent × language × persona.</li>
+        <li><b>Run Monitoring:</b> schedule daily runs per prompt set.</li>
+        <li><b>Extract signals:</b> mentions, rank, citations and confidence.</li>
+        <li><b>Generate Playbook:</b> tasks mapped from findings.</li>
+        <li><b>Verify:</b> rerun the same prompts to confirm lift.</li>
+      </ol>
+      <p>Keyword hints: “comparison”, “FAQ”, “schema”, “Organization”, “visibility score”.</p>
+    </section>
+
+    <section class="card" id="faq" style="margin-top:14px">
+      <h2>FAQ (Detectable Pattern)</h2>
+      <p>We include both FAQPage schema and a visible FAQ UI (details/summary).</p>
+
+      <details>
+        <summary>What is AI Visibility?</summary>
+        <p>It’s how often your brand is included in AI answers for relevant queries.</p>
+      </details>
+
+      <details>
+        <summary>What makes content “citable”?</summary>
+        <p>Clear structure (tables/lists), specifics, definitions, and updated information.</p>
+      </details>
+
+      <details>
+        <summary>How do I verify improvements?</summary>
+        <p>Run the same prompt set weekly and compare inclusion/citation deltas.</p>
+      </details>
+    </section>
+
+    <section class="card" id="pricing" style="margin-top:14px">
+      <h2>Pricing (Money Page Signal)</h2>
+      <p>This section helps your heuristic detect “money pages” (pricing/plans).</p>
+      <ul>
+        <li><b>Starter:</b> $499/mo</li>
+        <li><b>Pro:</b> $1,249/mo</li>
+        <li><b>Agency:</b> $2,999/mo</li>
+        <li><b>Enterprise:</b> custom</li>
+      </ul>
+      <p>
+        Tip: In your scanner, treat URLs containing <code>/pricing</code>, <code>/plans</code> or page headings containing “Pricing”
+        as money pages.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© OmniView Demo Brand</div>
+    <div style="margin-top:6px">
+      This page is intentionally scan-friendly for browser-only fetch + DOM parsing demos.
+    </div>
+  </footer>
+</body>
+</html>
